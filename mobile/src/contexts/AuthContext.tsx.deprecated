@@ -1,0 +1,17 @@
+/**
+ * @deprecated This file is deprecated. Use Zustand store instead.
+ * 
+ * Migration:
+ * - Old: import { useAuth } from '@/contexts/AuthContext'
+ * - New: import { useAuth } from '@/hooks/useAuth'
+ * 
+ * Or use Zustand store directly:
+ * - import { useAuthStore, useUser, useIsAuthenticated } from '@/stores/authStore'
+ * 
+ * This file is kept for reference only and will be removed in a future version.
+ */
+
+// This file has been migrated to Zustand
+// See: mobile/src/stores/authStore.ts
+// See: mobile/src/hooks/useAuth.ts (compatibility hook)
+

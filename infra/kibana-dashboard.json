@@ -1,0 +1,101 @@
+{
+  "version": "8.9.0",
+  "objects": [
+    {
+      "id": "marketplacex-search-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "search-history-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-user-activity-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "user-activity-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-product-events-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "product-events-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-order-events-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "order-events-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-cart-events-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "cart-events-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-payment-events-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "payment-events-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-review-events-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "review-events-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-error-logs-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": {
+        "title": "error-logs-*",
+        "timeFieldName": "timestamp",
+        "fields": "[]"
+      }
+    },
+    {
+      "id": "marketplacex-api-logs-pattern",
+      "type": "index-pattern",
+      "updated_at": "2024-11-20T00:00:00.000Z",
+      "version": "WzEsMV0=",
+      "attributes": "[]"
+    }
+  ]
+}
+
